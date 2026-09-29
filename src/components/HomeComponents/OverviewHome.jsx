@@ -5,20 +5,20 @@ import "@/css/HomeComponentsCss/OverviewHome.css";
 export default function OverviewHome() {
   const cards = [
     {
-      value: "50+",
+      value: "18+",
       label: "Global Clients"
     },
     {
-      value: "100+",
+      value: "53+",
       label: "Projects Delivered"
     },
     {
       value: "6+",
-      label: "Years of Craft"
+      label: "Years of Team Experience"
     },
     {
       value: "25+",
-      label: "Expert Team"
+      label: "Team Members"
     }
   ];
 
@@ -29,7 +29,10 @@ export default function OverviewHome() {
           <FaSquare size={10} style={{ marginRight: '10px' }} />
           BUILD WITH STRUCTURE. SCALE WITH CONFIDENCE.
         </span>
-        <h2 className="head-text-white">OVERVIEW.</h2>
+        <div className="overview-title" style={{ textAlign: 'left' }}>
+          <h2 className="head-text-white">OVERVIEW.</h2>
+          <p className="sub-para-text-white">A Web Anatomy Partner Brand</p>
+        </div>
       </div>
 
       <div className="overview-grid">

@@ -5,21 +5,20 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import "../../css/HomeComponentsCss/GredientScrollText.css";
 
-import logo1 from '../../assets/images/HomeImages/secondsectionlogos/logo1.png';
-import logo3 from '../../assets/images/HomeImages/secondsectionlogos/logo3.png';
-import logo4 from '../../assets/images/HomeImages/secondsectionlogos/logo4.png';
-import logo5 from '../../assets/images/HomeImages/secondsectionlogos/logo5.png';
-import logo6 from '../../assets/images/HomeImages/secondsectionlogos/logo6.png';
-import logo7 from '../../assets/images/HomeImages/secondsectionlogos/logo7.png';
-import logo8 from '../../assets/images/HomeImages/secondsectionlogos/logo8.png';
-import logo9 from '../../assets/images/HomeImages/secondsectionlogos/logo9.png';
-import logo10 from '../../assets/images/HomeImages/secondsectionlogos/logo10.png';
-import logo11 from '../../assets/images/HomeImages/secondsectionlogos/logo11.png';
-import logo12 from '../../assets/images/HomeImages/secondsectionlogos/logo12.png';
-import logo13 from '../../assets/images/HomeImages/secondsectionlogos/logo13.png';
-import logo14 from '../../assets/images/HomeImages/secondsectionlogos/logo14.png';
-import logo15 from '../../assets/images/HomeImages/secondsectionlogos/logo15.png';
-
+import logo1 from "../../assets/images/HomeImages/secondsectionlogos/logo1.png";
+import logo3 from "../../assets/images/HomeImages/secondsectionlogos/logo3.png";
+import logo4 from "../../assets/images/HomeImages/secondsectionlogos/logo4.png";
+import logo5 from "../../assets/images/HomeImages/secondsectionlogos/logo5.png";
+import logo6 from "../../assets/images/HomeImages/secondsectionlogos/logo6.png";
+import logo7 from "../../assets/images/HomeImages/secondsectionlogos/logo7.png";
+import logo8 from "../../assets/images/HomeImages/secondsectionlogos/logo8.png";
+import logo9 from "../../assets/images/HomeImages/secondsectionlogos/logo9.png";
+import logo10 from "../../assets/images/HomeImages/secondsectionlogos/logo10.png";
+import logo11 from "../../assets/images/HomeImages/secondsectionlogos/logo11.png";
+import logo12 from "../../assets/images/HomeImages/secondsectionlogos/logo12.png";
+import logo13 from "../../assets/images/HomeImages/secondsectionlogos/logo13.png";
+import logo14 from "../../assets/images/HomeImages/secondsectionlogos/logo14.png";
+import logo15 from "../../assets/images/HomeImages/secondsectionlogos/logo15.png";
 
 // Import car image asset
 import car1 from "@/assets/images/HomeImages/TextFadeSection/car1.avif";
@@ -28,7 +27,22 @@ if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
 }
 
-const logosList = [logo1, logo3, logo4, logo5, logo6, logo7, logo8, logo9, logo10, logo11, logo12, logo13, logo14, logo15];
+const logosList = [
+  logo1,
+  logo3,
+  logo4,
+  logo5,
+  logo6,
+  logo7,
+  logo8,
+  logo9,
+  logo10,
+  logo11,
+  logo12,
+  logo13,
+  logo14,
+  logo15,
+];
 
 const GredientScrollText = () => {
   const sectionRef = useRef(null);
@@ -54,13 +68,13 @@ const GredientScrollText = () => {
     const plainChars = []; // no plain chars anymore
 
     const gradientChars = section.querySelectorAll(
-      ".gradient-line-0, .gradient-line-1, .gradient-line-2, .gradient-line-3"
+      ".gradient-line-0, .gradient-line-1, .gradient-line-2, .gradient-line-3",
     );
 
     const subContent = section.querySelector(".sub-content-container");
 
     const prefersReducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
+      "(prefers-reduced-motion: reduce)",
     ).matches;
 
     const isMobile = window.innerWidth <= 768;
@@ -92,16 +106,17 @@ const GredientScrollText = () => {
       //   ease: "power2.out",
       // });
 
-      // 2. Reveal gradient characters (color transparent reveals CSS gradient)
-      tl.to(
+      // 2. Reveal gradient characters from invisible (transparent color shows CSS gradient)
+      tl.fromTo(
         gradientChars,
+        { opacity: 0, color: "transparent" },
         {
-          color: "transparent",
+          opacity: 1,
           duration: 1.8,
           stagger: 0.04,
           ease: "power2.out",
         },
-        "-=1.1" // Stagger overlap
+        "-=1.1", // Stagger overlap
       );
 
       // 3. Smoothly fade in subtitle & logos container without React state triggers (avoids layout jumping)
@@ -113,7 +128,7 @@ const GredientScrollText = () => {
           duration: 1.2,
           ease: "power2.out",
         },
-        "-=0.6" // Overlay near the end of the text animations
+        "-=2", // Overlay near the end of the text animations
       );
     }, section);
 
@@ -193,10 +208,8 @@ const GredientScrollText = () => {
         )}
         <div className="sticky-wrapper">
           <div className="text-container">
-
             <h1 className="main-title">
               {textLines.map((line, lineIndex) => {
-
                 // const isGradientLine = lineIndex > 0;
                 const getGradientClass = (index) => {
                   switch (index) {
@@ -252,22 +265,31 @@ const GredientScrollText = () => {
             {/* Subtitle and Partner Logos Row */}
             <div className="sub-content-container">
               <p className="text-subtitle">
-                Turning bold visions into brands that inspire<br className="desktop-break" />and thrive in the
-                digital age.
+                Turning bold visions into brands that inspire
+                <br className="desktop-break" />
+                and thrive in the digital age.
               </p>
 
               <div className="logos-marquee-wrapper">
                 <div className="logos-marquee-track">
                   {/* First copy */}
                   {logosList.map((logo, index) => (
-                    <div key={`a-${index}`} className="partner-logo-wrapper" title={`Logo ${index + 1}`}>
-                      <Image src={logo} alt={`logo${index + 1}`} width={150} />
+                    <div
+                      key={`a-${index}`}
+                      className="partner-logo-wrapper"
+                      title={`Logo ${index + 1}`}
+                    >
+                      <Image src={logo} alt={`logo${index + 1}`} width={200} />
                     </div>
                   ))}
                   {/* Duplicate for seamless loop */}
                   {logosList.map((logo, index) => (
-                    <div key={`b-${index}`} className="partner-logo-wrapper" title={`Logo ${index + 1}`}>
-                      <Image src={logo} alt={`logo${index + 1}`} width={150} />
+                    <div
+                      key={`b-${index}`}
+                      className="partner-logo-wrapper"
+                      title={`Logo ${index + 1}`}
+                    >
+                      <Image src={logo} alt={`logo${index + 1}`} width={200} />
                     </div>
                   ))}
                 </div>
@@ -276,8 +298,6 @@ const GredientScrollText = () => {
           </div>
         </div>
       </section>
-
-
     </div>
   );
 };

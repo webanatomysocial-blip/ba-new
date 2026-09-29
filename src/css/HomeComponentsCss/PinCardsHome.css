@@ -84,8 +84,7 @@
     flex-direction: column;
     justify-content: flex-start;
     gap: 30px;
-    width: 25%;
-    padding-top: 50px;
+    width: 40%;
     padding-bottom: 50px;
 }
 
@@ -135,7 +134,7 @@
     width: 35%;
     height: 100%;
     display: flex;
-    align-items: center;
+    align-items: start;
     justify-content: center;
 }
 
@@ -153,7 +152,7 @@
     justify-content: space-between;
     width: 20%;
     text-align: left;
-    padding-top: 50px;
+    padding-top: 0px;
     padding-bottom: 50px;
 }
 
