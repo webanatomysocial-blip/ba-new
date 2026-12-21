@@ -1,4 +1,4 @@
-"use client";
+// "use client";
 import KaaBanner from '@/caseStudyComponents/KaaBanner'
 import React from 'react'
 
@@ -9,6 +9,10 @@ import Overview from '@/caseStudyComponents/InnerPageOverview'
 import Details from '@/caseStudyComponents/Details'
 import OtherCaseStudies from '@/caseStudyComponents/OtherCaseStudies'
 
+export const metadata = {
+  title: "Cognitude Website Design Case Study | Business Anatomy",
+  description: "See how Business Anatomy developed a modern website for Cognitude, showcasing its neuroscience, artificial intelligence and research initiatives.",
+};
 
 export default function InnerPage() {
     return (

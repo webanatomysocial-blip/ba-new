@@ -1,4 +1,4 @@
-"use client";
+// "use client";
 import KaaBanner from '@/caseStudyComponents/KaaBanner'
 import React from 'react'
 
@@ -9,6 +9,10 @@ import Overview from '@/caseStudyComponents/InnerPageOverview'
 import Details from '@/caseStudyComponents/Details';
 import OtherCaseStudies from '@/caseStudyComponents/OtherCaseStudies'
 
+export const metadata = {
+  title: "Pearl Dental Surgery Case Study | Business Anatomy",
+  description: "Explore how Business Anatomy strengthened Pearl Dental Surgery's online presence through website development, SEO and social media marketing.",
+};
 
 export default function InnerPage() {
     return (

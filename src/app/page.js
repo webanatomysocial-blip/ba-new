@@ -17,9 +17,9 @@ const GlobalReach = dynamic(() => import("@/components/HomeComponents/GlobalReac
 import "@/app/globals.css";
 
 export const metadata = {
-  title: "Home | Business Anatomy",
+  title: "Digital Marketing & Web Development company | Business Anatomy",
   description:
-    "Business Anatomy builds and elevates digital brands through strategy, design, and innovation — digital marketing, web development, branding, and business growth consulting.",
+    "Business Anatomy helps businesses grow with digital marketing, branding, AI automation and web development solutions tailored to your goals.",
 };
 
 export default function Home() {

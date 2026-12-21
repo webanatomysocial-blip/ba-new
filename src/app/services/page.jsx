@@ -5,8 +5,8 @@ import bannerimage from '@/assets/images/servicesImages/servicesBanner.png';
 import OurServices from "@/components/HomeComponents/OurServices";
 
 export const metadata = {
-  title: "Services",
-  description: "Explore our creative and construction services.",
+  title: "Digital Marketing, Branding & Web Development Services",
+  description: "Explore Business Anatomy services, including SEO, digital marketing, branding, AI automation, web development and business growth solutions.",
 };
 
 export default function ServicesPage() {

@@ -1,4 +1,4 @@
-"use client";
+// "use client";
 import KaaBanner from "@/caseStudyComponents/KaaBanner";
 import React from "react";
 
@@ -7,6 +7,11 @@ import bannerBg from "@/assets/images/caseStudies/inner-case-study/inner-1.jpeg"
 import Overview from "@/caseStudyComponents/InnerPageOverview";
 import Details from "@/caseStudyComponents/Details";
 import OtherCaseStudies from "@/caseStudyComponents/OtherCaseStudies";
+
+export const metadata = {
+  title: "Dental Website Design Case Study | Business Anatomy",
+  description: "Explore how Business Anatomy created a calming, user-friendly dental website with thoughtful design, improved user experience and SEO optimisation.",
+};
 
 export default function DentistryForNervousPatientsPage() {
   return (

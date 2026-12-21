@@ -14,8 +14,8 @@ import image3 from "@/assets/images/HomeImages/howdowework/3.avif";
 
 
 export const metadata = {
-  title: "Web Development",
-  description: "Web development services from Business Anatomy — high-performance, storytelling-driven websites.",
+  title: "Web Development Services UK | Business Anatomy",
+  description: "Get web development services in the UK. We build responsive, user-friendly websites designed to improve performance and business growth.",
 };
 
 export default function DigitalMarketingPage() {

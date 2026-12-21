@@ -4,8 +4,8 @@ import CSFaq from "@/components/caseStudies/CSFaq";
 import bannerimage from '@/assets/images/about-page/banner/aboutUsBanner.png';
 
 export const metadata = {
-  title: "Case Studies",
-  description: "Explore our successful projects and case studies.",
+  title: "Digital Marketing & Web Design Case Studies | Business Anatomy",
+  description: "Explore Business Anatomy case studies showcasing website development, SEO, branding and digital marketing projects that help businesses grow.",
 };
 
 export default function CaseStudiesPage() {

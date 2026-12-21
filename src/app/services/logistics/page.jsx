@@ -12,8 +12,8 @@ import image2 from "@/assets/images/HomeImages/howdowework/2.avif";
 import image3 from "@/assets/images/HomeImages/howdowework/3.avif";
 
 export const metadata = {
-  title: "Logistics",
-  description: "Logistics solutions from Business Anatomy — sourcing, shipping, and supply chain efficiency.",
+  title: "Logistics Services UK | Business Anatomy",
+  description: "Explore reliable logistics services in the UK, including courier delivery, freight transportation, warehousing, distribution management and last-mile delivery.",
 };
 
 export default function AIAutomationPage() {

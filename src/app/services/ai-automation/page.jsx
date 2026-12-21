@@ -13,8 +13,8 @@ import image2 from "@/assets/images/HomeImages/howdowework/2.avif";
 import image3 from "@/assets/images/HomeImages/howdowework/3.avif";
 
 export const metadata = {
-  title: "AI Automation",
-  description: "AI automation services from Business Anatomy — streamline workflows and scale operations.",
+  title: "AI Automation Services UK | Business Anatomy",
+  description: "Simplify business operations with AI automation services in the UK. Automate repetitive tasks, improve workflows and support smarter business growth.",
 };
 
 export default function AIAutomationPage() {

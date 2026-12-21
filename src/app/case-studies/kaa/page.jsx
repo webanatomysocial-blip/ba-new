@@ -1,4 +1,4 @@
-"use client";
+// "use client";
 import KaaBanner from '@/caseStudyComponents/KaaBanner'
 import React from 'react'
 
@@ -7,6 +7,10 @@ import Overview from '@/caseStudyComponents/InnerPageOverview'
 import Details from '@/caseStudyComponents/Details';
 import OtherCaseStudies from '@/caseStudyComponents/OtherCaseStudies'
 
+export const metadata = {
+  title: "KAA Dentals Case Study | Business Anatomy",
+  description: "Discover how Business Anatomy helped KAA Dentals build its brand through website development, SEO, social media marketing and paid advertising.",
+};
 
 export default function InnerPage() {
     return (

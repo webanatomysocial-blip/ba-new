@@ -14,8 +14,8 @@ import image3 from "@/assets/images/HomeImages/howdowework/3.avif";
 
 
 export const metadata = {
-  title: "Digital Marketing",
-  description: "Digital marketing services from Business Anatomy — campaigns, SEO, and digital positioning that convert.",
+  title: "Digital Marketing Agency UK | Business Anatomy",
+  description: "Grow your business with digital marketing services in the UK. We offer SEO, social media marketing, paid advertising and e-commerce marketing.",
 };
 
 export default function DigitalMarketingPage() {

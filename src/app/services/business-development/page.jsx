@@ -13,8 +13,8 @@ import image3 from "@/assets/images/HomeImages/howdowework/3.avif";
 
 
 export const metadata = {
-  title: "Business Development Consultant",
-  description: "Business development consulting from Business Anatomy — strategy, creatives, and analytics-driven growth.",
+  title: "Business Development Consultant UK | Business Anatomy",
+  description: "Grow your business with strategic development consulting in the UK. Identify opportunities, strengthen operations and build a practical plan for growth.",
 };
 
 export default function DigitalMarketingPage() {
