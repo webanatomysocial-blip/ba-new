@@ -5,6 +5,7 @@
 import React, { useState, useEffect } from 'react'
 import { FaStar } from "react-icons/fa"
 import '../../css/HomeComponentsCss/HomeBanner.css'
+import GhostFibers from './GhostFibers'
 
 
 export default function HomeBanner() {
@@ -36,7 +37,37 @@ export default function HomeBanner() {
 
   return (
     <div className='hero_container'>
-       
+        <div className="hero-bg">
+            <GhostFibers
+                lineColor="#140E35"
+                glowColor="#3437A0"
+                speed={0.2}
+                scale={2}
+                rotation={0}
+                rotationSpeed={0.25}
+                layers={1}
+                waveAmplitude={0.015}
+                waveFrequency={4.15}
+                waveSpeed={0.15}
+                layerSpeed={0.08}
+                twist={0.1}
+                twistFrequency={5}
+                twistSpeed={1.2}
+                lineFrequency={5}
+                lineSpacing={2}
+                lineSharpness={16}
+                glowFalloff={10}
+                glowIntensity={1.6}
+                brightness={2}
+                blueBoost={1.25}
+                vignette={0.8}
+                grain={0.05}
+                dpr={0.75}
+                lightMode={false}
+                fps={60}
+                paused={false}
+            />
+        </div>
         <div className="hero">
             <div className="topHero">
                 <span className='sub-heading-white'>Welcome To Business Anatomy</span>
@@ -54,15 +85,7 @@ export default function HomeBanner() {
             </div>
 
             <div className="bottomHero">
-                <div className="rating">
-                    <FaStar size={20} color="#ffffff" />
-                    <FaStar size={20} color="#ffffff" />
-                    <FaStar size={20} color="#ffffff" />
-                    <FaStar size={20} color="#ffffff" />
-                    <FaStar size={20} color="#ffffff" />
-                    <p className='ratingText'>500+ Verified Reviews</p>
-                </div>
-                <div className="video">
+                    <div className="video">
                     {canPlayVideo && (
                         <video autoPlay muted loop playsInline>
                             <source src="/videos/homeBanner/banner.mp4" type="video/mp4" />

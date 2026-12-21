@@ -247,3 +247,14 @@
         flex-wrap: nowrap;
     }
 }
+/* GhostFibers WebGL background */
+.hero_container > .hero-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.hero_container::after {
+    display: none;
+}

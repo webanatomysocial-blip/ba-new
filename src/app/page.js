@@ -25,6 +25,7 @@ export const metadata = {
 export default function Home() {
   return (
     <>
+
       <HomeBanner />
       <GredientScrollText />
       <OverviewHome />
@@ -33,8 +34,8 @@ export default function Home() {
       <HowDoWeWork />
       <HomeVideoSection />
       <OurClients />
+          <LetBaSpark />
       <Faq />
-      <LetBaSpark />
       <GetInTouch />
       <GlobalReach />
     </>

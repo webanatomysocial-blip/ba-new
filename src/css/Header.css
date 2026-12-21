@@ -56,7 +56,8 @@
   height: auto;
   width: 150px;
   display: block;
-  /* filter: contrast(2) invert(1); */
+  /* light outline so the black "a" shows on dark backgrounds */
+  filter: drop-shadow(0 0 1px rgba(255, 255, 255, 0.4)) drop-shadow(0 0 6px rgba(255, 255, 255, 0.35));
 }
 
 /* Burger Toggle Button */

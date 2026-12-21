@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { FaVolumeMute, FaVolumeUp } from "react-icons/fa";
 import "../../css/HomeComponentsCss/HomeVideoSection.css";
+import mockup from "../../assets/images/desktop-mockup.png";
 
 export default function HomeVideoSection() {
     const videoRef = useRef(null);
@@ -49,6 +50,7 @@ export default function HomeVideoSection() {
             onMouseLeave={() => setShowCursor(false)}
             onClick={toggleMute}
         >
+            <img src={mockup.src} alt="" className="home-video-mockup" draggable="false" />
             {shouldLoad && (
                 <video
                     ref={videoRef}

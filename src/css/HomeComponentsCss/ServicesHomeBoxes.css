@@ -148,3 +148,46 @@
         margin-top: 0;
     }
 }
+/* Silk gradient background: drifts on its own, pans up/down with section scroll */
+.services-home-section {
+    view-timeline: --services-scroll block;
+}
+
+.service-home-box-parent {
+    isolation: isolate;
+}
+
+.service-home-box-parent::before,
+.service-home-box-parent::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.service-home-box-parent::before {
+    background: url(/images/services-bg.jpg) no-repeat;
+    background-size: 130% auto;
+    animation:
+        servicesBgDrift 18s ease-in-out infinite alternate,
+        servicesBgPan linear both;
+    animation-timeline: auto, --services-scroll;
+}
+
+/* black overlay — raise alpha for darker */
+.service-home-box-parent::after {
+    background: rgba(0, 0, 0, 0.35);
+}
+
+@keyframes servicesBgDrift {
+    0%   { background-size: 130% auto; background-position-x: 0%; filter: hue-rotate(0deg); }
+    50%  { background-size: 150% auto; background-position-x: 100%; filter: hue-rotate(-12deg); }
+    100% { background-size: 135% auto; background-position-x: 40%; filter: hue-rotate(8deg); }
+}
+
+@keyframes servicesBgPan {
+    from { background-position-y: 0%; }
+    to   { background-position-y: 100%; }
+}

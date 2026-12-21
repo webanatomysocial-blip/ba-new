@@ -6,7 +6,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { usePathname } from 'next/navigation';
 
-function LenisProvider({ children }) {
+function  LenisProvider({ children }) {
   const [lenis, setLenis] = useState(null);
   const pathname = usePathname();
 

@@ -1,13 +1,25 @@
 .home-video-wrapper {
     position: relative;
     width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
     height: auto;
     cursor: none;
 }
 
-.home-video {
+.home-video-mockup {
     width: 100%;
-    height: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Screen area of desktop-mockup.png (1920x1080): x 248-1681, y 52-957 */
+.home-video {
+    position: absolute;
+    left: 12.92%;
+    top: 4.81%;
+    width: 74.64%;
+    height: 83.8%;
     object-fit: cover;
     display: block;
 }
